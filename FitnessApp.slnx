@@ -1,0 +1,34 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/BuildingBlocks/">
+    <Project Path="src/BuildingBlocks/FitnessApp.Shared/FitnessApp.Shared.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/" />
+  <Folder Name="/src/Services/Authentication/">
+    <Project Path="src/Services/Authentication/FitnessApp.Authentication.Api/FitnessApp.Authentication.Api.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/FitnessCalculation/">
+    <Project Path="src/Services/FitnessCalculation/FitnessApp.FitnessCalculation.Api/FitnessApp.FitnessCalculation.Api.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Notification/">
+    <Project Path="src/Services/Notification/FitnessApp.Notification.Api/FitnessApp.Notification.Api.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Nutrition/">
+    <Project Path="src/Services/Nutrition/FitnessApp.Nutrition.Api/FitnessApp.Nutrition.Api.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/ProgressTracking/">
+    <Project Path="src/Services/ProgressTracking/FitnessApp.ProgressTracking.Api/FitnessApp.ProgressTracking.Api.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/SmartCoach/">
+    <Project Path="src/Services/SmartCoach/FitnessApp.SmartCoach.Api/FitnessApp.SmartCoach.Api.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/SubscriptionBilling/">
+    <Project Path="src/Services/SubscriptionBilling/FitnessApp.SubscriptionBilling.Api/FitnessApp.SubscriptionBilling.Api.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/UserProfile/">
+    <Project Path="src/Services/UserProfile/FitnessApp.UserProfile.Api/FitnessApp.UserProfile.Api.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Workout/">
+    <Project Path="src/Services/Workout/FitnessApp.Workout.Api/FitnessApp.Workout.Api.csproj" />
+  </Folder>
+</Solution>
